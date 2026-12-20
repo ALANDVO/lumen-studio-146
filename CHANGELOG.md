@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.3.1 — work-in-progress checkpoint
+
+- React frontend: Vite + React application built and dev server started on localhost:5173
+- Basic UI components (App with Counter HMR) displayed
+- All FastAPI checks pass (health, root, version endpoints)
+
 ## 1.3.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
